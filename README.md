@@ -1,11 +1,10 @@
-# 노선내비 (RouteNavi)
+# Router
 
-다중 경유지 노선 관리와 주행 안내를 위한 안드로이드 앱 **노선내비(RouteNavi)**의 설치 파일 배포 페이지입니다.
+다중 경유지 노선 관리와 주행 안내를 위한 안드로이드 앱 **Router**의 설치 파일 배포 페이지입니다.
 
 ## 다운로드
 
-- 최신 버전: [Releases에서 최신 설치 파일 받기](https://github.com/yedamreborn/routenavi-app/releases/latest)
-- 현재 버전(v0.7.0): [RouteNavi.apk](https://github.com/yedamreborn/routenavi-app/releases/download/v0.7.0/RouteNavi.apk) (약 53MB)
+- [최신 버전 받기 (RouteNavi.apk)](https://github.com/yedamreborn/routenavi-app/releases/latest/download/RouteNavi.apk) (약 55MB)
 
 안드로이드 8.0 이상 기기에서 설치할 수 있습니다.
 
